@@ -1,0 +1,30 @@
+# ==========================
+# Frontend (React)
+# ==========================
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.env
+
+# ==========================
+# Backend (Ballerina)
+# ==========================
+backend/target/
+backend/.ballerina/          # optional, if Ballerina creates it
+backend/.env                 # if you have environment files
+
+# ==========================
+# IDE / Editor
+# ==========================
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# ==========================
+# OS files
+# ==========================
+.DS_Store
+Thumbs.db
