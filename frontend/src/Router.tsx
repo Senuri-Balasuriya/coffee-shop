@@ -21,12 +21,17 @@ import AddToCartPage from './pages/AddToCartPage';
 import ProceedToCheckoutPage from './pages/ProceedToCheckoutPage';
 import TrackOrderPage from './pages/TrackOrderPage';
 
+import ContactPage from './pages/ContactPage';
+import AboutUsPage from './pages/AboutUsPage';
+
 export default function Router() {
   return (
     <Routes>
       {/* Landing Page Route */}
       <Route element={<LandingLayout />}>
         <Route path="/" element={<LandingPage />} />
+  <Route path="/contact" element={<ContactPage />} />
+  <Route path="/about" element={<AboutUsPage />} />
       </Route>
       
       {/* Auth Routes */}
